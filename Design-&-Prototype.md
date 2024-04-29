@@ -1,0 +1,1 @@
+https://www.figma.com/file/extxPkZprn2qFjV5y3pE5y/blogo.web3?type=design&node-id=1%3A3&mode=dev&t=7C4DIyT6BT4aYLte-1
